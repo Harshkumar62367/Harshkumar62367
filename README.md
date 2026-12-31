@@ -38,7 +38,7 @@ const harsh = {
 
 ## Tech
 
-| | |
+| Area | Tools |
 |:--|:--|
 | **AI** | LLMs, AI agents, MCP, RAG, OpenAI, Gemini, LangChain, LlamaIndex |
 | **Languages** | TypeScript, JavaScript, Python, Java, C++ |
@@ -57,9 +57,3 @@ const harsh = {
 | 2nd | Binay Holdings Hackathon | 2024 |
 | 1st | BitDAO Global Student Hackathon | 2023 |
 | 1st | Byteverse Hack, NIT Patna, Filecoin track | 2023 |
-
-## Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=harshkumar62367&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&hide_border=true" alt="GitHub activity graph for the last month" />
-</div>
